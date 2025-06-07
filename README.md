@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 
 <!-- <img src="https://media.giphy.com/media/xUPGGDNsLvqsBOhuU0/giphy.gif" width="280px" height="200px" /> -->
 
-<img src="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/79731568097599.5b50bca477735.jpg"/>
+<img src="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/79731568097599.5b50bca477735.jpg"/> 
 
 <br>
 <p align="center">
@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 
 
 
-<a href="https://app.daily.dev/jamal252"><img src="https://api.daily.dev/devcards/71cb363081084de29f5ce04b237296ca.png?r=r3w" width="200"  alt="Jamaal Abdirahim Mohamed's Dev Card"/></a>
+
 <br>
 
 
