@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/garden-night.svg">
-  <img src="img/garden-day.svg" width="100%" alt="Hi, I'm Jamal. A garden with one flower for each day I worked on GitHub in the last 12 months. Orgi the goat walks above it.">
+  <img src="img/garden-day.svg" width="100%" alt="Jamal Abdirahim, full-stack developer in Mogadishu. A garden with one flower for each day I worked on GitHub in the last 12 months. Orgi the goat walks above it.">
 </picture>
 
 <p align="center">
@@ -9,43 +9,43 @@
   <a href="https://x.com/Jamal_Abdirahim"><img src="img/button-x.webp" height="44" alt="Follow me on X"></a>
 </p>
 
-I'm a full-stack developer in Mogadishu, Somalia, and the founder of **Somali JS**, a community of more than 100 JavaScript developers.
+<p align="center">
+I build SaaS dashboards, online stores and the systems behind them, from the first design to the server.<br>
+I founded <b>Somali JS</b>, a community of more than 100 JavaScript developers. I take freelance work.
+</p>
 
-## My last 12 months
+<h3 align="center">What do you need?</h3>
 
-<img src="img/numbers.svg" width="100%" alt="My numbers on GitHub in the last 12 months">
+<p align="center">
+  <a href="mailto:jamaalabdirahim@gmail.com?subject=I%20need%20a%20website&body=Hello%20Jamal%2C%0A%0AI%20need%20a%20new%20website.%0A%0A-%20What%20it%20is%20for%3A%20%0A-%20When%20I%20need%20it%3A%20%0A-%20My%20budget%3A%20%0A%0AThank%20you%2C%0A"><picture><source media="(prefers-color-scheme: dark)" srcset="img/website-night.svg"><img src="img/website-day.svg" width="277" alt="I need a website: open an email to Jamal"></picture></a>
+  <a href="mailto:jamaalabdirahim@gmail.com?subject=I%20need%20a%20web%20app&body=Hello%20Jamal%2C%0A%0AI%20need%20a%20web%20app.%0A%0A-%20What%20it%20is%20for%3A%20%0A-%20When%20I%20need%20it%3A%20%0A-%20My%20budget%3A%20%0A%0AThank%20you%2C%0A"><picture><source media="(prefers-color-scheme: dark)" srcset="img/web-app-night.svg"><img src="img/web-app-day.svg" width="277" alt="I need a web app: open an email to Jamal"></picture></a>
+  <a href="mailto:jamaalabdirahim@gmail.com?subject=I%20need%20a%20redesign&body=Hello%20Jamal%2C%0A%0AI%20have%20a%20website%20and%20need%20a%20new%20design.%20The%20address%20is%3A%20%0A%0A-%20What%20it%20is%20for%3A%20%0A-%20When%20I%20need%20it%3A%20%0A-%20My%20budget%3A%20%0A%0AThank%20you%2C%0A"><picture><source media="(prefers-color-scheme: dark)" srcset="img/redesign-night.svg"><img src="img/redesign-day.svg" width="277" alt="I need a redesign: open an email to Jamal"></picture></a>
+</p>
 
-## My week
+<h3 align="center">My GitHub</h3>
 
-<img src="img/week.svg" width="100%" alt="Seven kites, one for each day of the week. The higher the kite, the more contributions on that day.">
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="img/years-night.svg"><img src="img/years-day.svg" width="418" alt="A 3D rocket flies up along the line of my contributions by year"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="img/week-night.svg"><img src="img/week-day.svg" width="418" alt="Contributions on each day of the week"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="img/languages-night.svg"><img src="img/languages-day.svg" width="418" alt="Main languages of my public projects"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="img/milestones-night.svg"><img src="img/milestones-day.svg" width="418" alt="My milestones on GitHub, with Orgi the goat"></picture>
+</p>
 
-## Languages in my public work
+<p align="center"><b>Latest public work</b><br>
+<!-- repositories --><a href="https://github.com/jamaal-Abdirahem/Rising-Tension">Rising-Tension</a> &nbsp;·&nbsp; <a href="https://github.com/jamaal-Abdirahem/flutter-course-project-">flutter-course-project</a> &nbsp;·&nbsp; <a href="https://github.com/jamaal-Abdirahem/flutter-assignment-two">flutter-assignment-two</a><!-- end -->
+</p>
 
-<img src="img/languages.svg" width="100%" alt="Hot-air balloons at sunset. The biggest balloon is the main language of most of my public repositories.">
+<h3 align="center">Leave a flower</h3>
 
-## My years on GitHub
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/meadow-night.svg"><img src="img/meadow-day.svg" width="100%" alt="The meadow of my visitors: one flower with a name for each person who planted one"></picture>
 
-<img src="img/years.svg" width="100%" alt="One rocket for each year on GitHub. The higher the rocket, the more contributions in that year.">
+<p align="center">Pick a colour, then press the green button on the next page.</p>
 
-## Stamps Orgi collected
+<p align="center">
+  <a href="https://github.com/jamaal-Abdirahem/jamaal-Abdirahem/issues/new?title=Plant%20a%20flower%3A%20white&body=Press%20the%20green%20button%20below.%20Your%20flower%20grows%20in%20a%20few%20minutes%2C%20with%20your%20GitHub%20name."><img src="img/plant-white.webp" height="44" alt="Plant a white flower"></a> &nbsp;
+  <a href="https://github.com/jamaal-Abdirahem/jamaal-Abdirahem/issues/new?title=Plant%20a%20flower%3A%20yellow&body=Press%20the%20green%20button%20below.%20Your%20flower%20grows%20in%20a%20few%20minutes%2C%20with%20your%20GitHub%20name."><img src="img/plant-yellow.webp" height="44" alt="Plant a yellow flower"></a> &nbsp;
+  <a href="https://github.com/jamaal-Abdirahem/jamaal-Abdirahem/issues/new?title=Plant%20a%20flower%3A%20orange&body=Press%20the%20green%20button%20below.%20Your%20flower%20grows%20in%20a%20few%20minutes%2C%20with%20your%20GitHub%20name."><img src="img/plant-orange.webp" height="44" alt="Plant a orange flower"></a> &nbsp;
+  <a href="https://github.com/jamaal-Abdirahem/jamaal-Abdirahem/issues/new?title=Plant%20a%20flower%3A%20red&body=Press%20the%20green%20button%20below.%20Your%20flower%20grows%20in%20a%20few%20minutes%2C%20with%20your%20GitHub%20name."><img src="img/plant-red.webp" height="44" alt="Plant a red flower"></a>
+</p>
 
-<img src="img/stamps.svg" width="100%" alt="My GitHub milestones as six postage stamps">
-
-## Latest public work
-
-<!-- repositories -->
-
-| Repository | Language | Last change |
-| --- | --- | --- |
-| [Rising-Tension](https://github.com/jamaal-Abdirahem/Rising-Tension) | TypeScript | July 2026 |
-| [flutter-course-project](https://github.com/jamaal-Abdirahem/flutter-course-project-) | Dart | June 2026 |
-| [flutter-assignment-two](https://github.com/jamaal-Abdirahem/flutter-assignment-two) | Dart | April 2026 |
-| [Repaireconnect](https://github.com/jamaal-Abdirahem/Repaireconnect) | JavaScript | March 2026 |
-| [service-dispatch-backend](https://github.com/jamaal-Abdirahem/service-dispatch-backend-) | TypeScript | March 2026 |
-| [quran-playlist-sharing](https://github.com/jamaal-Abdirahem/quran-playlist-sharing-) | TypeScript | February 2026 |
-
-<!-- end -->
-
-<img src="img/camp.webp" width="100%" alt="A night camp by a lake. Orgi sleeps on top of the name Jamal in lights.">
-
-<sub>This page updates itself every day. The numbers come from GitHub, and [this small program](tracker/update.mjs) draws the pictures.</sub>
+<p align="center"><sub>Drawn again every day from my GitHub activity by <a href="tracker/update.mjs">my own program</a>.</sub></p>

@@ -1,25 +1,38 @@
-# Every day: ask GitHub for the numbers, draw the pictures again, and save them if something changed.
+# Every day, and each time a visitor plants a flower: ask GitHub for the numbers, draw the pictures again and save them.
 name: Update my profile
 on:
   schedule:
     - cron: '17 3 * * *' # 06:17 in Mogadishu
   workflow_dispatch:
+  issues:
+    types: [opened]
 permissions:
   contents: write
+  issues: write
 concurrency: update
 jobs:
   update:
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'Plant a flower')
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      PLANTED: ${{ github.workspace }}/../planted.txt
     steps:
       - uses: actions/checkout@v4
       - run: node tracker/update.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - run: |
-          git add README.md img
+          git add README.md img tracker/visitors.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Update the numbers"
           git push
+      - name: Thank the visitors
+        run: |
+          for number in $(cat "$PLANTED"); do
+            gh issue close "$number" --comment "Thank you! Your flower grows in the meadow now: https://github.com/$GITHUB_REPOSITORY_OWNER. It can take a few minutes before you see it."
+          done
