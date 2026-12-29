@@ -49,3 +49,5 @@ I founded <b>Somali JS</b>, a community of more than 100 JavaScript developers. 
 </p>
 
 <p align="center"><sub>Drawn again every day from my GitHub activity by <a href="tracker/update.mjs">my own program</a>.</sub></p>
+
+<a href="mailto:jamaalabdirahim@gmail.com"><img src="img/footer.svg" width="100%" alt="Thank you for visiting. A night camp by a lake: Orgi the goat sleeps on top of the name Jamal in lights. Press it to send me a message."></a>
