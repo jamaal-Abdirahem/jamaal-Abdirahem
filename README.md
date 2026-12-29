@@ -39,13 +39,13 @@ I founded <b>Somali JS</b>, a community of more than 100 JavaScript developers. 
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/meadow-night.svg"><img src="img/meadow-day.svg" width="100%" alt="The meadow of my visitors: one flower with a name for each person who planted one"></picture>
 
-<p align="center">Pick a colour, then press the green button on the next page.</p>
+<p align="center"><b>1.</b> Pick a colour. &nbsp; <b>2.</b> Press <b>Create</b> on the next page.</p>
 
 <p align="center">
-  <a href="https://github.com/jamaal-Abdirahem/jamaal-Abdirahem/issues/new?title=Plant%20a%20flower%3A%20white&body=Press%20the%20green%20button%20below.%20Your%20flower%20grows%20in%20a%20few%20minutes%2C%20with%20your%20GitHub%20name."><img src="img/plant-white.webp" height="44" alt="Plant a white flower"></a> &nbsp;
-  <a href="https://github.com/jamaal-Abdirahem/jamaal-Abdirahem/issues/new?title=Plant%20a%20flower%3A%20yellow&body=Press%20the%20green%20button%20below.%20Your%20flower%20grows%20in%20a%20few%20minutes%2C%20with%20your%20GitHub%20name."><img src="img/plant-yellow.webp" height="44" alt="Plant a yellow flower"></a> &nbsp;
-  <a href="https://github.com/jamaal-Abdirahem/jamaal-Abdirahem/issues/new?title=Plant%20a%20flower%3A%20orange&body=Press%20the%20green%20button%20below.%20Your%20flower%20grows%20in%20a%20few%20minutes%2C%20with%20your%20GitHub%20name."><img src="img/plant-orange.webp" height="44" alt="Plant a orange flower"></a> &nbsp;
-  <a href="https://github.com/jamaal-Abdirahem/jamaal-Abdirahem/issues/new?title=Plant%20a%20flower%3A%20red&body=Press%20the%20green%20button%20below.%20Your%20flower%20grows%20in%20a%20few%20minutes%2C%20with%20your%20GitHub%20name."><img src="img/plant-red.webp" height="44" alt="Plant a red flower"></a>
+  <a href="https://github.com/jamaal-Abdirahem/jamaal-Abdirahem/issues/new?title=Plant%20a%20flower%3A%20white&body=Press%20Create%20to%20plant%20your%20flower.%20It%20grows%20in%20a%20few%20minutes%2C%20with%20your%20GitHub%20name."><img src="img/plant-white.webp" height="44" alt="Plant a white flower"></a> &nbsp;
+  <a href="https://github.com/jamaal-Abdirahem/jamaal-Abdirahem/issues/new?title=Plant%20a%20flower%3A%20yellow&body=Press%20Create%20to%20plant%20your%20flower.%20It%20grows%20in%20a%20few%20minutes%2C%20with%20your%20GitHub%20name."><img src="img/plant-yellow.webp" height="44" alt="Plant a yellow flower"></a> &nbsp;
+  <a href="https://github.com/jamaal-Abdirahem/jamaal-Abdirahem/issues/new?title=Plant%20a%20flower%3A%20orange&body=Press%20Create%20to%20plant%20your%20flower.%20It%20grows%20in%20a%20few%20minutes%2C%20with%20your%20GitHub%20name."><img src="img/plant-orange.webp" height="44" alt="Plant an orange flower"></a> &nbsp;
+  <a href="https://github.com/jamaal-Abdirahem/jamaal-Abdirahem/issues/new?title=Plant%20a%20flower%3A%20red&body=Press%20Create%20to%20plant%20your%20flower.%20It%20grows%20in%20a%20few%20minutes%2C%20with%20your%20GitHub%20name."><img src="img/plant-red.webp" height="44" alt="Plant a red flower"></a>
 </p>
 
 <p align="center"><sub>Drawn again every day from my GitHub activity by <a href="tracker/update.mjs">my own program</a>.</sub></p>
